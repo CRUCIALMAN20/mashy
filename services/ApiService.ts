@@ -17,9 +17,8 @@ const MockAsyncStorage = {
   },
 };
 
-const BASE_URL = __DEV__ 
-  ? 'http://192.168.0.102:3001/api' 
-  : 'https://smashy-backend-3t4393ze3-crucialman20s-projects.vercel.app/api';
+// Production backend URL - latest deployment
+const BASE_URL = 'https://smashy-backend-72050pjby-crucialman20s-projects.vercel.app/api';
 
 interface RegisterData {
   name: string;

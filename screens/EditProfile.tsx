@@ -11,9 +11,8 @@ import {
   Modal,
   TextInput,
   Alert,
-  Slider,
-  BackHandler,
 } from 'react-native';
+import { BackHandler } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useUser } from '../context/UserContext';
 

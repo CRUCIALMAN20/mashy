@@ -24,8 +24,13 @@ dotenv.config();
 const app = express();
 const PORT = process.env.PORT || 3001;
 
-// Middleware
-app.use(cors());
+// Middleware - Configure CORS for React Native
+app.use(cors({
+  origin: '*', // Allow all origins for React Native
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization', 'Accept'],
+  credentials: false // Set to false for wildcard origin
+}));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
